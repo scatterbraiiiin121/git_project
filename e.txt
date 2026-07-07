@@ -1,0 +1,1 @@
+this is a first line in e.txt in feature branch
